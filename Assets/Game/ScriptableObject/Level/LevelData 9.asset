@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43f7ff3836abf9549815e5a2b1039566, type: 3}
+  m_Name: LevelData 9
+  m_EditorClassIdentifier: 
+  levelPrefab: {fileID: 470536064821807939, guid: 40f335d242e2e864c90b8adfec04078b, type: 3}
+  unlockedByDefault: 0
+  timeLimit: 1000000
+  moneyReward: 100

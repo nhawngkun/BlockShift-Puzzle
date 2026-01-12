@@ -1,0 +1,14 @@
+
+-Controls
++Tap and hold a block, drag your finger to move it.
++Release to stop moving.
+
+-Game Rules & Mechanics
+
++Each block has its own color, and it must reach the door of the same color.
+
++Blocks can’t move through each other, so you need to plan the move order carefully.
+
++Some levels contain walls or twisted obstacles that change how you move.
+
++When all blocks reach their matching doors, the level is completed and you move to the next stage.
